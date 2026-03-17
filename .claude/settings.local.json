@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python generate_watermarks.py --seed 42)",
+      "Edit",
+      "Bash(python split_dataset.py --seed 42)"
+    ]
+  }
+}
